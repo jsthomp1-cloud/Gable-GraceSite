@@ -179,6 +179,15 @@ p { margin: 0 0 1.2em; }
 .nav-toggle-checkbox { display: none; }
 .nav-toggle { display: none; }
 
+/* Mid-size screens: keep the menu on one line */
+.nav-links a, .dropdown-label, .nav-cta { white-space: nowrap; }
+@media (min-width: 881px) and (max-width: 1240px) {
+  .nav-wrap { gap: 1.2rem; }
+  .nav-links { gap: 1.3rem; font-size: 0.8rem; }
+  .logo-img { height: 72px; min-width: 170px; }
+  .nav-cta { padding: 0.6rem 1rem; }
+}
+
 @media (max-width: 880px) {
   .container { padding-left: 1.5rem; padding-right: 1.5rem; }
   .nav-wrap {
